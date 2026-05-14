@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generated Startup Idea</title>
+</head>
+<body>
+    <h1>🔥 Best Startup Idea</h1>
+    <p>{{ idea }}</p>
+
+    <h2>📊 SWOT Analysis</h2>
+    <ul>
+        {% for k,v in swot.items() %}
+            <li><b>{{ k }}:</b> {{ v }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>📈 Business Model Canvas</h2>
+    <ul>
+        {% for k,v in bmc.items() %}
+            <li><b>{{ k }}:</b> {{ v }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>🎤 Pitch</h2>
+    <p>{{ pitch }}</p>
+
+    <a href="/">Generate Another Idea</a>
+</body>
+</html>
